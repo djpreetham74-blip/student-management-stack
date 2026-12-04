@@ -1,0 +1,114 @@
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: Roll No: Name: Age: Course: CGPA: -> Pushed. Current top: [101, Asha Rao]
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: Roll No: Name: Age: Course: CGPA: -> Pushed. Current top: [102, Vivek Nair]
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: Roll No: -> Duplicate roll number. Student not added.
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: Roll No: Name: Age: Course: CGPA:   CGPA must be between 0.0 and 10.0.
+CGPA: -> Pushed. Current top: [103, Meera K]
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Removed [103, Meera K] and saved to history. Current top: [102, Vivek Nair]
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Undo successful. Restored [103, Meera K]. Current top: [103, Meera K]
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: Roll No to search: -> Found: Roll: 102 | Name: Vivek Nair | Age: 20 | Course: ECE | CGPA: 7.9
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Students (top to bottom):
+    Roll: 103 | Name: Meera K | Age: 21 | Course: ME | CGPA: 9.1
+    Roll: 102 | Name: Vivek Nair | Age: 20 | Course: ECE | CGPA: 7.9
+    Roll: 101 | Name: Asha Rao | Age: 19 | Course: CSE | CGPA: 8.7
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Invalid choice. Enter a number from 1 to 7.
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Invalid choice. Enter a number from 1 to 7.
+
+===== Student Management System (Stack-based) =====
+1. Add Student
+2. Remove Last-Added Student
+3. View Most Recently Added Student
+4. Display All Students
+5. Search Student by Roll Number
+6. Undo Last Delete
+7. Exit
+Enter your choice: -> Stacks cleared. Goodbye!
